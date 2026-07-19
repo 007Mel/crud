@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Flask & Html/Css, Javascript</title>
+  </head>
+  <body>
+    <div class="big-title">Manipulating data from the backend (Flask)</div>
+    <div class="message-box alert hide">
+      Data added to the database
+      <span class="hide-btn">X</span>
+    </div>
+    <main class="container">
+      <div class="left-content">
+        <div class="form-input-area">
+          <form action="">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="John" />
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="john@blog.com" />
+            <label for="pay">Pay ($)</label>
+            <input type="text" id="pay" placeholder="1300" />
+            <input type="submit" value="+ Add" id="sub-btn" />
+          </form>
+        </div>
+      </div>
+      <div class="right-content">
+        <div class="title-area">List of Employees</div>
+        <div class="table-area">
+          <div class="table-head">
+            <div class="id-box">Id</div>
+            <div class="username-box">Username</div>
+            <div class="email-box">Email</div>
+            <div class="pay-box">Pay ($)</div>
+          </div>
+          <div class="table-body">
+            <div class="id-box">1</div>
+            <div class="username-box">Mel</div>
+            <div class="email-box">mel@blog.com</div>
+            <div class="pay-box">950</div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
